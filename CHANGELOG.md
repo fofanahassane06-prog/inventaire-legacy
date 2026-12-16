@@ -2,31 +2,27 @@
 
 
 
-\## \[Unreleased]
+\## \[1.0.0]
 
 
 
 \### Ajouts
 
-\- Documentation du projet et règles de contribution
+\- Documentation et règles de contribution.
 
-\- Licence MIT
+\- Licence MIT.
 
-\- Modèle de configuration .env.example
+\- Modèle de configuration .env.example.
 
 
 
 \### Corrections
 
-\- Suppression du fichier sensible de l'historique
+\- Arrondi du montant TTC à deux décimales.
 
-\- Nettoyage des fichiers compilés et des sauvegardes
+\- Application du nouveau taux de TVA à 5,5 %.
 
+\- Résolution du conflit entre les branches arrondi et nouvelle-tva.
 
-
-\### Modifications en attente de fusion
-
-\- Arrondi du montant TTC à deux décimales
-
-\- Nouveau taux de TVA à 5,5 %
+\- Nettoyage des fichiers inutiles et de l'historique Git.
 
