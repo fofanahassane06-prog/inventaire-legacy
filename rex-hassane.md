@@ -1,26 +1,26 @@
-\# Retour d'expérience - Al Hassane Fofana
+# Retour d'expérience - Al Hassane Fofana
 
 
 
-\## Mes contributions
+## Mes contributions
 
 
 
-\- Audit et nettoyage du dépôt inventaire-legacy.
+- Audit et nettoyage du dépôt inventaire-legacy.
 
-\- Rédaction de la documentation du projet.
+- Rédaction de la documentation du projet.
 
-\- Configuration de la protection de main.
+- Configuration de la protection de main.
 
-\- Création des Issues et du tableau GitHub Projects.
+- Création des Issues et du tableau GitHub Projects.
 
-\- Préparation des Pull Requests #5 et #6.
+- Préparation des Pull Requests #5 et #6.
 
-\- Résolution du conflit dans Panier.java.
+- Résolution du conflit dans Panier.java.
 
 
 
-\## Difficultés rencontrées
+## Difficultés rencontrées
 
 
 
@@ -44,7 +44,7 @@ conflit, car elles modifiaient la même ligne de code.
 
 
 
-\## Solutions apportées
+## Solutions apportées
 
 
 
@@ -64,7 +64,7 @@ Le montant obtenu est de 16,35 euros.
 
 
 
-\## Ce que je ferais autrement
+## Ce que je ferais autrement
 
 
 
@@ -80,11 +80,11 @@ l'organisation des revues avec mon binôme dès le début.
 
 
 
-\## Traces de mes contributions
+## Traces de mes contributions
 
 
 
-\- Pull Request #5 : https://github.com/fofanahassane06-prog/inventaire-legacy/pull/5
+- Pull Request #5 : https://github.com/fofanahassane06-prog/inventaire-legacy/pull/5
 
-\- Pull Request #6 : https://github.com/fofanahassane06-prog/inventaire-legacy/pull/6
+- Pull Request #6 : https://github.com/fofanahassane06-prog/inventaire-legacy/pull/6
 

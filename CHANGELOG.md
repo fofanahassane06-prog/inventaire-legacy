@@ -1,28 +1,28 @@
-\# Changelog
+# Changelog
 
 
 
-\## \[1.0.0]
+## [1.0.0]
 
 
 
-\### Ajouts
+### Ajouts
 
-\- Documentation et règles de contribution.
+- Documentation et règles de contribution.
 
-\- Licence MIT.
+- Licence MIT.
 
-\- Modèle de configuration .env.example.
+- Modèle de configuration .env.example.
 
 
 
-\### Corrections
+### Corrections
 
-\- Arrondi du montant TTC à deux décimales.
+- Arrondi du montant TTC à deux décimales.
 
-\- Application du nouveau taux de TVA à 5,5 %.
+- Application du nouveau taux de TVA à 5,5 %.
 
-\- Résolution du conflit entre les branches arrondi et nouvelle-tva.
+- Résolution du conflit entre les branches arrondi et nouvelle-tva.
 
-\- Nettoyage des fichiers inutiles et de l'historique Git.
+- Nettoyage des fichiers inutiles et de l'historique Git.
 
