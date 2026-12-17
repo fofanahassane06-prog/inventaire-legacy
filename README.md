@@ -1,8 +1,8 @@
-\# Inventaire Legacy
+# Inventaire Legacy
 
 
 
-\## Présentation
+## Présentation
 
 
 
@@ -12,7 +12,7 @@ le montant TTC d'un panier.
 
 
 
-\## Lancement
+## Lancement
 
 
 
@@ -22,7 +22,7 @@ Prérequis : Java 17 ou supérieur.
 
 ```bash
 
-javac src/\*.java
+javac src/*.java
 
 java -cp src Panier
 
@@ -30,7 +30,7 @@ java -cp src Panier
 
 
 
-\## Contribution
+## Contribution
 
 
 

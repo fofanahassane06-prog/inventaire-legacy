@@ -1,4 +1,4 @@
-\# Inventaire Legacy v1.0.0
+# Inventaire Legacy v1.0.0
 
 
 
